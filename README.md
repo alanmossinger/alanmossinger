@@ -1,6 +1,6 @@
 # Alan Mössinger
 
-**AI/ML & Energy | Geoscientist Senior Leader | E&P, Electricity, Renewables & Storage | Portfolio Strategy & Capital Allocation | AI Governance**
+**AI Transformation Leader | AI/ML & Energy Data Scientist | E&P, Electricity, Renewables & Storage | Portfolio Strategy & Capital Allocation | AI Governance**
 
 I build AI systems that turn forecasts into decisions an energy company can defend: which projects to fund, how to dispatch an asset, when to alert an operator. My background is twenty years in the energy industry, from subsurface geoscience to portfolio strategy and enterprise AI, and an M.S. in Applied Data Science (AI concentration) from the University of Michigan.
 
@@ -37,7 +37,6 @@ Every project below runs on public data, ships its tests, and states its limitat
 - M.Sc. Reservoir Geoscience and Engineering, IFP School, France
 - Executive MBA in Strategy, COPPEAD / UFRJ
 - Executive Program in General Management (EPGM), MIT Sloan School of Management
-- General Management Program (GMP), Harvard Business School
 - Renewable Energy and Emerging Technologies, Stanford University
 - Data Engineering Certificate, MIT
 - B.S. Geology, UFPR
