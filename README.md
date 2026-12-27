@@ -2,7 +2,7 @@
 
 **AI Transformation Leader | AI/ML & Energy Data Scientist | E&P, Electricity, Power, Renewables & Storage | Portfolio Strategy & Capital Allocation | AI Governance**
 
-I build AI systems that turn forecasts into decisions an energy company can defend: which projects to fund, how to dispatch an asset, when to alert an operator. My background is twenty years in the energy industry, from subsurface geoscience to portfolio strategy and enterprise AI, and an M.S. in Applied Data Science (AI concentration) from the University of Michigan.
+Connecting business, people and technology, I build AI transformation that turn forecasts into decisions an energy company can defend: which projects to fund, how to dispatch an asset, when to alert an operator. My background is twenty years in the energy industry, from subsurface to portfolio strategy and enterprise AI, MSc in Engineering and Geoscience, Executive MBA, and an M.S. in Applied Data Science (AI concentration) from the University of Michigan.
 
 Based in the United States. U.S. permanent resident; German and Brazilian citizen.
 
@@ -28,8 +28,9 @@ Every project below runs on public data, ships its tests, and states its limitat
 ## Background
 
 - **Energy.** Twenty years at Petrobras across geoscience, petrophysics, reservoir studies, portfolio management, energy transition and enterprise AI.
-- **AI and data science.** Forecasting, survival analysis, optimization under uncertainty, generative AI with human oversight.
+- **AI and data science.** Forecasting, survival analysis, optimization under uncertainty, generative AI with human oversight, AI agents.
 - **Strategy.** Capital allocation, risk management and leading multidisciplinary teams in capital-intensive businesses.
+- Strong Business acumen and change management.
 
 ## Education
 
