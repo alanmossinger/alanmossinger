@@ -1,6 +1,6 @@
 # Alan Mössinger
 
-**Energy & AI Transformation Leader | 20 Years at Petrobras | AI Strategy, Adoption & Execution | Portfolio Optimization | Data Science, Architecture & Governance | Power, Renewables, Storage & E&P**
+**Energy & AI Transformation Leader | 20 Years at Petrobras | AI Strategy, Adoption & Execution | Portfolio Optimization | Data Science, Architecture & Governance | E&P, Power, Renewables & Storage**
 
 Connecting business, people and technology, I build AI transformation that turn forecasts into decisions an energy company can defend: which projects to fund, how to dispatch an asset, when to alert an operator. My background is twenty years in the energy industry, from subsurface to portfolio strategy and enterprise AI, MSc in Engineering and Geoscience, Executive MBA, and an M.S. in Applied Data Science (AI concentration) from the University of Michigan.
 
